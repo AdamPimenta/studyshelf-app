@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Equoterapia | [Nome da profissional]</title>
+  <meta name="description" content="Equoterapia: terapia com cavalos para desenvolvimento físico, emocional e social. Agende uma sessão.">
+  <style>
+    :root {
+      --bg: #faf7f2;
+      --surface: #ffffff;
+      --text: #2e2a24;
+      --muted: #6b645a;
+      --accent: #7a5c3a;
+      --accent-soft: #efe5d6;
+      --green: #4f7a5a;
+      --radius: 16px;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --bg: #1d1b18;
+        --surface: #26231f;
+        --text: #f2ede4;
+        --muted: #b7ae9f;
+        --accent: #d9b88a;
+        --accent-soft: #35302a;
+        --green: #8fb89a;
+      }
+    }
+    :root[data-theme="dark"] {
+      --bg: #1d1b18;
+      --surface: #26231f;
+      --text: #f2ede4;
+      --muted: #b7ae9f;
+      --accent: #d9b88a;
+      --accent-soft: #35302a;
+      --green: #8fb89a;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+    }
+    .wrap { max-width: 1000px; margin: 0 auto; padding: 0 16px; }
+    h1, h2, h3 { line-height: 1.2; margin: 0 0 12px; }
+    h1 { font-size: clamp(2rem, 6vw, 3.2rem); }
+    h2 { font-size: clamp(1.5rem, 4vw, 2.1rem); }
+    h3 { font-size: 1.15rem; }
+    p { margin: 0 0 12px; }
+    a { color: var(--accent); }
+
+    header {
+      position: sticky; top: 0; z-index: 10;
+      background: var(--bg);
+      border-bottom: 1px solid var(--accent-soft);
+    }
+    header .wrap {
+      display: flex; align-items: center; justify-content: space-between;
+      min-height: 60px; gap: 12px; flex-wrap: wrap;
+      padding-top: 8px; padding-bottom: 8px;
+    }
+    .brand { font-weight: 700; color: var(--accent); text-decoration: none; }
+    nav a {
+      color: var(--text); text-decoration: none; margin-left: 16px; font-size: 0.95rem;
+    }
+    nav a:hover { color: var(--accent); }
+
+    .hero { padding: 64px 0 48px; }
+    .hero p.lead { font-size: 1.15rem; color: var(--muted); max-width: 640px; }
+
+    .btn {
+      display: inline-block; padding: 14px 22px; border-radius: 999px;
+      background: var(--accent); color: var(--surface);
+      text-decoration: none; font-weight: 600; margin-top: 8px;
+    }
+    .btn.ghost {
+      background: transparent; color: var(--accent); border: 2px solid var(--accent);
+    }
+
+    section { padding: 48px 0; }
+    .grid {
+      display: grid; gap: 16px;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    }
+    .card {
+      background: var(--surface); border-radius: var(--radius);
+      padding: 20px; border: 1px solid var(--accent-soft);
+    }
+    .card .icon { font-size: 1.6rem; margin-bottom: 8px; }
+    .muted { color: var(--muted); }
+    .steps { counter-reset: step; list-style: none; padding: 0; margin: 0; }
+    .steps li {
+      counter-increment: step; position: relative;
+      padding: 0 0 16px 48px; margin-bottom: 8px;
+    }
+    .steps li::before {
+      content: counter(step);
+      position: absolute; left: 0; top: 0;
+      width: 34px; height: 34px; border-radius: 50%;
+      background: var(--green); color: #fff;
+      display: flex; align-items: center; justify-content: center; font-weight: 700;
+    }
+    .contact-box {
+      background: var(--accent-soft); border-radius: var(--radius);
+      padding: 28px; text-align: center;
+    }
+    .placeholder { background: #fff3c4; color: #5a4700; padding: 0 4px; border-radius: 4px; }
+    footer {
+      padding: 32px 0; color: var(--muted); font-size: 0.9rem;
+      border-top: 1px solid var(--accent-soft); margin-top: 32px;
+    }
+
+    @media (max-width: 600px) {
+      nav a { margin-left: 12px; }
+      .hero { padding: 40px 0 32px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="wrap">
+      <a class="brand" href="#inicio">Equoterapia</a>
+      <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#como">Como funciona</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="wrap">
+        <h1>Equoterapia</h1>
+        <p class="lead">
+          Terapia com o auxílio de cavalos para desenvolvimento motor, emocional, cognitivo e social.
+          Um atendimento acolhedor, feito com cuidado e respeito ao ritmo de cada pessoa.
+        </p>
+        <a class="btn" href="#contato">Agendar uma sessão</a>
+        <a class="btn ghost" href="#servicos">Conhecer os atendimentos</a>
+      </div>
+    </section>
+
+    <section id="sobre">
+      <div class="wrap">
+        <h2>Sobre a profissional</h2>
+        <p>
+          Sou <span class="placeholder">[nome da profissional]</span>, <span class="placeholder">[formação e registro profissional]</span>.
+          <span class="placeholder">[Escreva aqui um parágrafo sobre sua trajetória, sua relação com os cavalos e sua forma de trabalhar.]</span>
+        </p>
+        <p class="muted">
+          Na equoterapia, o movimento do cavalo oferece estímulos que trabalham equilíbrio, postura, coordenação
+          e atenção. Tudo acontece em um ambiente tranquilo, com foco na evolução de cada pessoa.
+        </p>
+      </div>
+    </section>
+
+    <section id="servicos">
+      <div class="wrap">
+        <h2>Atendimentos</h2>
+        <div class="grid">
+          <div class="card">
+            <div class="icon">🧠</div>
+            <h3>Desenvolvimento motor</h3>
+            <p class="muted">Equilíbrio, postura, coordenação e controle do tronco e da cabeça.</p>
+          </div>
+          <div class="card">
+            <div class="icon">💬</div>
+            <h3>Comunicação e cognição</h3>
+            <p class="muted">Atenção, linguagem, organização e interação com o ambiente.</p>
+          </div>
+          <div class="card">
+            <div class="icon">💛</div>
+            <h3>Emoção e socialização</h3>
+            <p class="muted">Autoconfiança, vínculo, cooperação e convivência com outras pessoas.</p>
+          </div>
+          <div class="card">
+            <div class="icon">🐴</div>
+            <h3>Para quem</h3>
+            <p class="muted">Crianças, adolescentes e adultos com deficiência ou necessidades específicas. <span class="placeholder">[ajuste conforme o atendimento real]</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="como">
+      <div class="wrap">
+        <h2>Como funciona</h2>
+        <ol class="steps">
+          <li>
+            <h3>Primeiro contato</h3>
+            <p class="muted">Você envia uma mensagem e conversamos sobre a necessidade de quem será atendido.</p>
+          </li>
+          <li>
+            <h3>Avaliação</h3>
+            <p class="muted">Um encontro inicial para entender o histórico, os objetivos e como será o acompanhamento.</p>
+          </li>
+          <li>
+            <h3>Sessões</h3>
+            <p class="muted">Atendimentos semanais <span class="placeholder">[duração e frequência]</span>, sempre com acompanhamento individual.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="contato">
+      <div class="wrap">
+        <div class="contact-box">
+          <h2>Vamos conversar?</h2>
+          <p class="muted">Entre em contato para tirar dúvidas ou agendar uma sessão.</p>
+          <p><strong>WhatsApp:</strong> <span class="placeholder">[(00) 00000-0000]</span></p>
+          <p><strong>Endereço:</strong> <span class="placeholder">[endereço do local de atendimento]</span></p>
+          <p><strong>Instagram:</strong> <span class="placeholder">[@perfil]</span></p>
+          <a class="btn" href="https://wa.me/5500000000000" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>© <span id="ano"></span> <span class="placeholder">[Nome da profissional]</span>. Todos os direitos reservados.</p>
+      <p class="muted">Este site não substitui avaliação e acompanhamento profissional.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('ano').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

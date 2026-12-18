@@ -1,11 +1,12 @@
 /* Service worker do Minha Estante Virtual: deixa o app funcionando sem internet.
    Todos os arquivos do app são guardados no primeiro acesso; os PDFs da pessoa
    ficam no IndexedDB (não passam por aqui). A versão e a lista de arquivos vêm do build. */
-const VERSION = '036e77ece2-mwtznc6j';
+const VERSION = '1df9b38f3f-mxs91hfq';
 const PRECACHE = [
  "./",
- "./app-KMO3PMIP.js",
- "./app-QDQ3NKWQ.css",
+ "./apagar-conta.html",
+ "./app-3PA3WNLW.css",
+ "./app-XMCQAK6C.js",
  "./fonts/atkinson-hyperlegible-next-latin-400-normal-T2TIKS3B.woff",
  "./fonts/atkinson-hyperlegible-next-latin-400-normal-XD2DM5SQ.woff2",
  "./fonts/atkinson-hyperlegible-next-latin-500-normal-HSKVGJQV.woff2",
@@ -31,6 +32,7 @@ const PRECACHE = [
  "./index.html",
  "./manifest.webmanifest",
  "./privacidade.html",
+ "./termos.html",
  "./vendor/html-to-pdfmake.js",
  "./vendor/jszip.min.js",
  "./vendor/mammoth.browser.min.js",
